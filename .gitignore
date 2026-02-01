@@ -1,4 +1,6 @@
 data/*/
+data/all_annot.json
+data/his_index.json
 output/
 __pycache__/
 *.pyc
