@@ -1,0 +1,14 @@
+data/*/
+output/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
+src/api_resources.py
+*.zip
+*.z01
+*.z02
+*.z03
+*.z04
+*.z05
